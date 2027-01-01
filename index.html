@@ -124,7 +124,7 @@
       max-width: 100%;
     }
 
-    /* Finora Deep Navy Balance Hero Card (Matching 20px Radius) */
+    /* Finora Deep Navy Balance Hero Card */
     .hero-card {
       background: radial-gradient(circle at 90% 10%, rgba(56, 189, 248, 0.22) 0%, rgba(16, 32, 66, 0) 48%),
                   linear-gradient(135deg, #0F1D3A 0%, #192E5B 100%);
@@ -261,7 +261,7 @@
 
     .modal-card {
       width: 100%;
-      max-width: 450px;
+      max-width: 460px;
       background: #FFFFFF;
       border: 1px solid #E2E8F0;
       border-radius: 22px;
@@ -300,7 +300,7 @@
       </div>
       <div class="min-w-0">
         <h2 class="text-[15px] font-extrabold text-finora-text leading-tight truncate">Budget Gue</h2>
-        <p class="text-[11px] font-semibold text-finora-muted mt-0.5 truncate">Siklus Gajian Pribadi</p>
+        <p class="text-[11px] font-semibold text-finora-muted mt-0.5 truncate">Siklus Gajian &amp; Berankas</p>
       </div>
     </div>
 
@@ -339,6 +339,16 @@
         <div class="min-w-0">
           <p class="text-[13.5px] font-bold leading-tight">Finance Plan</p>
           <p class="text-[11px] opacity-75 mt-0.5 leading-snug truncate">Pos anggaran &amp; estafet</p>
+        </div>
+      </button>
+
+      <button type="button" data-tab="vault" class="nav-tab-item w-full justify-start items-center gap-3 px-3.5 py-3 rounded-xl text-left">
+        <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+        </svg>
+        <div class="min-w-0">
+          <p class="text-[13.5px] font-bold leading-tight">Berankas Keuangan</p>
+          <p class="text-[11px] opacity-75 mt-0.5 leading-snug truncate">Darurat, tabungan &amp; tujuan</p>
         </div>
       </button>
 
@@ -470,33 +480,33 @@
     <!-- ================= MAIN CONTENT (SAFE BOTTOM PADDING ANTI-NETLIFY WATERMARK) ================= -->
     <main id="main-content" class="w-full max-w-4xl lg:max-w-[1160px] mx-auto px-4 sm:px-6 lg:px-8 pt-5 lg:pt-6 pb-[116px] lg:pb-[96px]">
 
-      <!-- ==================== PAGE 1: OVERVIEW (ALIGNED 50:50 BENTO GRID, UNIFORM 16px GAP) ==================== -->
+      <!-- ==================== PAGE 1: OVERVIEW ==================== -->
       <section id="view-overview" class="space-y-4">
 
         <!-- Welcome Empty-State Card -->
         <div id="overview-onboarding" class="hidden card p-5 sm:p-6">
           <span class="inline-flex items-center px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
-            Siap Dipakai · Siklus Gajian Fleksibel
+            Siap Dipakai · Siklus Gajian &amp; Berankas
           </span>
           <h2 class="text-xl sm:text-2xl font-extrabold text-finora-text mt-3 leading-snug">
             Selamat datang di Budget Gue
           </h2>
           <p class="text-xs sm:text-sm text-finora-muted mt-1 leading-relaxed">
-            Atur alur keuangan mulai dari hari gajian masuk (tanggal 4 atau 5) tanpa terganggu pergantian kalender:
+            Atur pos bulanan mulai dari hari gajian masuk, pantau Buffer Dana otomatis, dan kumpulkan tujuan lintas-siklus di Berankas Keuangan:
           </p>
 
           <div class="mt-4 grid grid-cols-1 lg:grid-cols-3 gap-3">
             <div class="fin-tile p-3.5">
-              <p class="text-xs font-bold text-finora-navy">1. Mulai Saat Gaji Masuk</p>
-              <p class="text-xs text-finora-muted mt-1">Tekan <strong>Mulai Siklus Baru</strong> saat gajian cair, lalu susun pos di Finance Plan.</p>
+              <p class="text-xs font-bold text-finora-navy">1. Siklus Gajian Fleksibel</p>
+              <p class="text-xs text-finora-muted mt-1">Tekan <strong>Mulai Siklus Baru</strong> saat gajian masuk (tgl 4/5) dan duplikat pos bulanan.</p>
             </div>
             <div class="fin-tile p-3.5">
-              <p class="text-xs font-bold text-emerald-700">2. Buffer Dana Otomatis</p>
-              <p class="text-xs text-finora-muted mt-1">Sisa murni pemasukan di luar plan otomatis jadi Buffer Dana untuk keperluan mendadak.</p>
+              <p class="text-xs font-bold text-sky-700">2. Buffer Dana Otomatis</p>
+              <p class="text-xs text-finora-muted mt-1">Sisa murni pemasukan di luar pos bulanan otomatis jadi Buffer Dana.</p>
             </div>
             <div class="fin-tile p-3.5">
-              <p class="text-xs font-bold text-blue-700">3. Pantau Harian &amp; Estafet</p>
-              <p class="text-xs text-finora-muted mt-1">Transaksi tanggal 1–4 tetap masuk siklus aktif dan estafet bisa ditarik manual kapan saja.</p>
+              <p class="text-xs font-bold text-emerald-700">3. Berankas Keuangan</p>
+              <p class="text-xs text-finora-muted mt-1">Dana darurat, tabungan &amp; tujuan lintas-siklus—bisa disetor dari komisi/freelance kapan saja.</p>
             </div>
           </div>
 
@@ -505,13 +515,14 @@
               class="goto-btn min-h-[44px] px-5 rounded-xl bg-finora-navy hover:bg-finora-navy2 text-white text-xs sm:text-sm font-bold">
               Isi Finance Plan
             </button>
-            <button type="button" class="btn-trigger-new-cycle min-h-[44px] px-5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 text-xs sm:text-sm font-bold">
-              Mulai Siklus Gajian Baru
+            <button type="button" data-goto="vault"
+              class="goto-btn min-h-[44px] px-5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-700 border border-emerald-200 text-xs sm:text-sm font-bold">
+              Buka Berankas Keuangan
             </button>
           </div>
         </div>
 
-        <!-- TOP OVERVIEW ROW: 50% Hero Card | 50% 2x2 KPI Cards (Uniform gap-4) -->
+        <!-- TOP OVERVIEW ROW: 50% Hero Card | 50% 2x2 KPI Cards -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-stretch">
 
           <!-- Finora Deep Navy Balance Card -->
@@ -563,16 +574,16 @@
                 <span class="text-[11px] sm:text-xs font-semibold">Buffer</span>
               </button>
 
-              <button type="button" data-goto="plan" class="goto-btn hero-action-btn min-h-[64px] p-2 flex-col gap-1.5">
-                <svg class="w-4 h-4 text-indigo-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2" />
+              <button type="button" data-goto="vault" class="goto-btn hero-action-btn min-h-[64px] p-2 flex-col gap-1.5">
+                <svg class="w-4 h-4 text-emerald-200" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
                 </svg>
-                <span class="text-[11px] sm:text-xs font-semibold">Plan</span>
+                <span class="text-[11px] sm:text-xs font-semibold">Berankas</span>
               </button>
             </div>
           </div>
 
-          <!-- 2x2 Finora KPI Grid (Matching gap-4 & equal row height) -->
+          <!-- 2x2 Finora KPI Grid -->
           <div class="grid grid-cols-2 gap-4">
             <div class="card p-4 sm:p-5 flex flex-col justify-between">
               <div class="flex items-center gap-2.5">
@@ -606,16 +617,16 @@
 
             <div class="card p-4 sm:p-5 flex flex-col justify-between">
               <div class="flex items-center gap-2.5">
-                <div class="w-9 h-9 rounded-xl bg-violet-50 text-violet-600 flex items-center justify-center flex-shrink-0">
+                <div class="w-9 h-9 rounded-xl bg-teal-50 text-teal-600 flex items-center justify-center flex-shrink-0">
                   <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
                   </svg>
                 </div>
-                <p class="text-xs font-semibold text-finora-muted leading-tight">Tabungan &amp; Inves</p>
+                <p class="text-xs font-semibold text-finora-muted leading-tight">Saldo Berankas</p>
               </div>
               <div class="mt-3">
-                <p id="kpi-invest" class="tabular-nums text-lg sm:text-xl font-extrabold text-finora-text truncate">Rp 0</p>
-                <p id="kpi-invest-sub" class="tabular-nums text-[11px] text-emerald-600 font-semibold mt-0.5">Tercatat: Rp 0</p>
+                <p id="kpi-vault-total" class="tabular-nums text-lg sm:text-xl font-extrabold text-finora-text truncate">Rp 0</p>
+                <p id="kpi-vault-sub" class="tabular-nums text-[11px] text-teal-600 font-semibold mt-0.5 truncate">Darurat + Tujuan</p>
               </div>
             </div>
 
@@ -637,7 +648,7 @@
 
         </div>
 
-        <!-- BOTTOM OVERVIEW ROW: 50% Radar | 50% Buffer Dana (Flush Equal Height items-stretch) -->
+        <!-- BOTTOM OVERVIEW ROW: 50% Radar | 50% Buffer Dana -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-stretch">
 
           <!-- Radar Pengeluaran Pokok -->
@@ -669,7 +680,6 @@
               </button>
             </div>
 
-            <!-- Buffer Summary Highlight -->
             <div class="fin-tile p-4 space-y-3">
               <div class="flex items-start justify-between gap-3">
                 <div>
@@ -704,13 +714,29 @@
               </div>
             </div>
 
-            <!-- Recent Buffer Transactions -->
             <div class="mt-3.5 flex-1 flex flex-col">
               <p class="text-[11px] font-bold text-finora-muted uppercase tracking-wider mb-2">Pemakaian Buffer Terbaru</p>
               <div id="overview-buffer-recent" class="card-body flex-1"></div>
             </div>
           </div>
 
+        </div>
+
+        <!-- BERANKAS KEUANGAN SNAPSHOT STRIP ON OVERVIEW -->
+        <div class="card p-5">
+          <div class="card-header">
+            <div>
+              <div class="flex items-center gap-2">
+                <h3 class="text-base font-extrabold text-finora-text">Berankas Keuangan</h3>
+                <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-teal-50 text-teal-700 border border-teal-200">Lintas Siklus</span>
+              </div>
+              <p class="text-xs text-finora-muted mt-0.5">Dana Darurat &amp; tujuan keuangan yang terus terakumulasi tanpa perlu di-copy tiap siklus</p>
+            </div>
+            <button type="button" data-goto="vault" class="goto-btn text-xs font-bold text-finora-blue hover:underline">
+              Kelola Berankas
+            </button>
+          </div>
+          <div id="overview-vault-list" class="grid grid-cols-1 lg:grid-cols-2 gap-3"></div>
         </div>
 
       </section>
@@ -721,7 +747,7 @@
         <!-- Header & Start New Cycle Button -->
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
           <div>
-            <p class="text-[11px] font-bold tracking-wider uppercase text-finora-blue">Finance Plan · 7 Kategori + Buffer Dana</p>
+            <p class="text-[11px] font-bold tracking-wider uppercase text-finora-blue">Finance Plan · Pos Bulanan + Buffer Dana</p>
             <h2 id="plan-month-title" class="text-2xl sm:text-3xl font-extrabold text-finora-text mt-0.5">Siklus Jan 2027</h2>
             <p id="plan-cycle-range" class="text-xs text-finora-muted mt-0.5">Mulai 1 Jan 2027</p>
           </div>
@@ -744,7 +770,7 @@
                 <span class="px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-emerald-100 text-emerald-800">Estafet Manual</span>
               </div>
               <p class="text-xs text-finora-muted mt-1 leading-relaxed">
-                Otomatis terhitung dari <strong>Pemasukan dikurangi total pos rencana</strong>. Saldo Estafet tidak masuk otomatis, tapi bisa kamu tambahkan manual di bawah.
+                Otomatis terhitung dari <strong>Pemasukan dikurangi pos bulanan</strong>. Dana darurat &amp; tujuan jangka panjang dipisah di menu <strong>Berankas Keuangan</strong>.
               </p>
             </div>
             <div class="flex items-center gap-2 flex-shrink-0">
@@ -780,7 +806,6 @@
             </div>
           </div>
 
-          <!-- Quick Pull Rollover from Previous Cycle (Manual 1-click) -->
           <div id="rollover-pull-container" class="hidden mt-3.5 pt-3.5 border-t border-sky-200/70 flex flex-wrap items-center justify-between gap-2">
             <span class="text-xs text-finora-muted">Ada sisa dana di siklus sebelumnya. Mau masukkan manual ke Buffer Dana?</span>
             <button id="btn-pull-rollover" type="button"
@@ -793,12 +818,145 @@
           </div>
         </div>
 
-        <!-- 7 Categories Container (Equal-height rows with items-stretch) -->
+        <!-- Monthly Categories Container -->
         <div id="plan-categories-container" class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-stretch"></div>
 
       </section>
 
-      <!-- ==================== PAGE 3: CATATAN HARIAN ==================== -->
+      <!-- ==================== PAGE 3: BERANKAS KEUANGAN (NEW DEDICATED MENU) ==================== -->
+      <section id="view-vault" class="hidden space-y-4">
+
+        <!-- Header & Actions -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div>
+            <p class="text-[11px] font-bold tracking-wider uppercase text-teal-600">Berankas Keuangan · Lintas Siklus</p>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-finora-text mt-0.5">Dana Darurat &amp; Tujuan</h2>
+            <p class="text-xs text-finora-muted mt-0.5">Saldo akumulasi jangka panjang—setor fleksibel kapan saja (gaji, komisi, atau freelance)</p>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button id="btn-vault-add-goal" type="button"
+              class="min-h-[42px] px-4 rounded-xl bg-finora-sub hover:bg-slate-100 text-finora-text border border-finora-border text-xs font-bold">
+              <svg class="w-4 h-4 text-finora-blue" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+              </svg>
+              <span>Pos / Tujuan Baru</span>
+            </button>
+            <button id="btn-vault-quick-deposit" type="button"
+              class="min-h-[42px] px-4 rounded-xl bg-finora-navy hover:bg-finora-navy2 text-white text-xs font-bold">
+              <svg class="w-4 h-4 text-emerald-300" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6m0 0v6m0-6h6m-6 0H6" />
+              </svg>
+              <span>Setor Dana</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Top Berankas Bento: Total Saldo Hero + 2x2 Summary -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-stretch">
+          <div class="hero-card p-5 sm:p-6 flex flex-col justify-between text-white">
+            <div>
+              <div class="flex items-center justify-between gap-2">
+                <span class="text-xs font-semibold text-slate-300 tracking-wide">Total Saldo Berankas</span>
+                <span class="px-3 py-1 rounded-full text-[11px] font-bold bg-emerald-400/20 text-emerald-200 border border-emerald-300/30">Akumulasi Lintas Siklus</span>
+              </div>
+              <p id="vault-hero-total" class="tabular-nums text-3xl sm:text-4xl font-extrabold text-white mt-3 tracking-tight">Rp 0</p>
+              <p id="vault-hero-target-sub" class="tabular-nums text-xs text-slate-300 mt-2">Total Target: Rp 0 (0%)</p>
+            </div>
+
+            <div class="w-full h-2.5 rounded-full bg-white/15 mt-4 overflow-hidden">
+              <div id="vault-hero-bar" class="h-full rounded-full bg-emerald-400" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div class="card p-4 sm:p-5 flex flex-col justify-between">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-rose-50 text-rose-600 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+                  </svg>
+                </div>
+                <p class="text-xs font-semibold text-finora-muted leading-tight">Dana Darurat</p>
+              </div>
+              <div class="mt-3">
+                <p id="vault-kpi-emergency" class="tabular-nums text-lg sm:text-xl font-extrabold text-finora-text truncate">Rp 0</p>
+                <p id="vault-kpi-emergency-target" class="tabular-nums text-[11px] text-finora-muted mt-0.5 truncate">Target: Rp 0</p>
+              </div>
+            </div>
+
+            <div class="card p-4 sm:p-5 flex flex-col justify-between">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
+                  </svg>
+                </div>
+                <p class="text-xs font-semibold text-finora-muted leading-tight">Tabungan &amp; Tujuan</p>
+              </div>
+              <div class="mt-3">
+                <p id="vault-kpi-goals" class="tabular-nums text-lg sm:text-xl font-extrabold text-finora-text truncate">Rp 0</p>
+                <p id="vault-kpi-goals-count" class="text-[11px] text-blue-600 font-semibold mt-0.5">0 pos aktif</p>
+              </div>
+            </div>
+
+            <div class="card p-4 sm:p-5 flex flex-col justify-between">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4" />
+                  </svg>
+                </div>
+                <p class="text-xs font-semibold text-finora-muted leading-tight">Setor Siklus Ini</p>
+              </div>
+              <div class="mt-3">
+                <p id="vault-kpi-cycle-in" class="tabular-nums text-lg sm:text-xl font-extrabold text-emerald-600 truncate">Rp 0</p>
+                <p class="text-[11px] text-finora-muted mt-0.5">Masuk ke brankas</p>
+              </div>
+            </div>
+
+            <div class="card p-4 sm:p-5 flex flex-col justify-between">
+              <div class="flex items-center gap-2.5">
+                <div class="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center flex-shrink-0">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
+                  </svg>
+                </div>
+                <p class="text-xs font-semibold text-finora-muted leading-tight">Tarik Siklus Ini</p>
+              </div>
+              <div class="mt-3">
+                <p id="vault-kpi-cycle-out" class="tabular-nums text-lg sm:text-xl font-extrabold text-finora-text truncate">Rp 0</p>
+                <p class="text-[11px] text-finora-muted mt-0.5">Keluar dari brankas</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vault Buckets & Activity Feed (Aligned 50:50 Bento) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-stretch">
+          <div class="lg:col-span-7 card p-5 flex flex-col">
+            <div class="card-header">
+              <div>
+                <h3 class="text-base font-extrabold text-finora-text">Daftar Pos Berankas</h3>
+                <p class="text-xs text-finora-muted mt-0.5">Pantau progres target &amp; setor cepat saat ada rezeki tambahan</p>
+              </div>
+            </div>
+            <div id="vault-buckets-list" class="card-body flex-1"></div>
+          </div>
+
+          <div class="lg:col-span-5 card p-5 flex flex-col">
+            <div class="card-header">
+              <div>
+                <h3 class="text-base font-extrabold text-finora-text">Mutasi Berankas</h3>
+                <p class="text-xs text-finora-muted mt-0.5">Catatan setoran &amp; penarikan brankas</p>
+              </div>
+            </div>
+            <div id="vault-logs-list" class="card-body flex-1"></div>
+          </div>
+        </div>
+
+      </section>
+
+      <!-- ==================== PAGE 4: CATATAN HARIAN ==================== -->
       <section id="view-daily" class="hidden space-y-4">
 
         <div class="flex items-end justify-between gap-2">
@@ -816,7 +974,6 @@
         </div>
 
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-          <!-- Left Sticky Summary -->
           <div class="lg:col-span-4 lg:sticky lg:top-[84px] space-y-4">
             <div class="card p-5">
               <div class="flex flex-wrap lg:flex-col lg:items-start items-center justify-between gap-3">
@@ -843,7 +1000,6 @@
             </div>
           </div>
 
-          <!-- Right Filter & Transaction Feed -->
           <div class="lg:col-span-8 space-y-4 min-w-0">
             <div id="daily-filter-pills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1 lg:flex-wrap lg:overflow-visible"></div>
 
@@ -855,7 +1011,7 @@
 
       </section>
 
-      <!-- ==================== PAGE 4: ANALISA (ALIGNED 50:50 BENTO GRID, UNIFORM 16px GAP) ==================== -->
+      <!-- ==================== PAGE 5: ANALISA ==================== -->
       <section id="view-analytics" class="hidden space-y-4">
 
         <div>
@@ -864,7 +1020,6 @@
           <p id="analytics-cycle-range" class="text-xs text-finora-muted mt-0.5">Mulai 1 Jan 2027</p>
         </div>
 
-        <!-- Rollover Clarification Banner -->
         <div id="analytics-rollover-note" class="hidden rounded-2xl bg-sky-50 border border-sky-200 p-4 flex items-start gap-3">
           <svg class="w-5 h-5 text-sky-600 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -872,7 +1027,6 @@
           <p id="analytics-rollover-text" class="text-xs text-sky-900 leading-relaxed font-medium"></p>
         </div>
 
-        <!-- 4 Summary Metrics (Splits cleanly on the 50% center axis) -->
         <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
           <div class="card p-4 sm:p-5">
             <p class="text-[11px] font-semibold text-finora-muted">Pengeluaran vs Masuk</p>
@@ -880,9 +1034,9 @@
             <p id="an-exp-sub" class="tabular-nums text-[11px] text-finora-muted mt-1 truncate">Rp 0 / Rp 0</p>
           </div>
           <div class="card p-4 sm:p-5">
-            <p class="text-[11px] font-semibold text-finora-muted">Tabungan &amp; Inves</p>
-            <p id="an-save-ratio" class="tabular-nums text-xl sm:text-2xl font-extrabold text-emerald-600 mt-1">0%</p>
-            <p id="an-save-sub" class="tabular-nums text-[11px] text-finora-muted mt-1 truncate">Rencana: Rp 0</p>
+            <p class="text-[11px] font-semibold text-finora-muted">Setor Berankas</p>
+            <p id="an-save-ratio" class="tabular-nums text-xl sm:text-2xl font-extrabold text-teal-600 mt-1">0%</p>
+            <p id="an-save-sub" class="tabular-nums text-[11px] text-finora-muted mt-1 truncate">Siklus ini: Rp 0</p>
           </div>
           <div class="card p-4 sm:p-5">
             <p class="text-[11px] font-semibold text-finora-muted">Sisa Buffer Dana</p>
@@ -896,18 +1050,14 @@
           </div>
         </div>
 
-        <!-- Finora Donut + Bar Chart Row (Aligned 50:50 & Equal Height) -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-stretch">
-
-          <!-- Finora Budget Donut Chart -->
           <div class="card p-5 flex flex-col">
             <h3 class="text-base font-extrabold text-finora-text">Komposisi Realisasi</h3>
-            <p class="text-xs text-finora-muted mb-4">Proporsi pengeluaran aktual siklus ini</p>
+            <p class="text-xs text-finora-muted mb-4">Proporsi pengeluaran &amp; alokasi siklus ini</p>
             <div id="finora-donut-chart" class="flex-1 flex items-center justify-center my-2"></div>
             <div id="finora-donut-legend" class="mt-4 space-y-2"></div>
           </div>
 
-          <!-- Bar Chart: Rencana vs Realisasi -->
           <div class="card p-5 flex flex-col">
             <div class="flex flex-wrap items-start justify-between gap-2 mb-3">
               <div>
@@ -922,10 +1072,8 @@
               <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-[#10B981]"></span>Realisasi</span>
             </div>
           </div>
-
         </div>
 
-        <!-- Breakdown + Top Expenses (Aligned 50:50 & Equal Height) -->
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 items-stretch">
           <div class="card p-5 flex flex-col">
             <h3 class="text-base font-extrabold text-finora-text">Rincian Progres Kategori</h3>
@@ -959,7 +1107,7 @@
           </div>
           <div class="min-w-0">
             <h2 class="text-sm font-extrabold text-finora-text leading-tight truncate">Budget Gue</h2>
-            <p class="text-[11px] font-semibold text-finora-muted mt-0.5 truncate">Siklus Gajian Pribadi</p>
+            <p class="text-[11px] font-semibold text-finora-muted mt-0.5 truncate">Siklus Gajian &amp; Berankas</p>
           </div>
         </div>
         <button id="btn-close-drawer" type="button" aria-label="Tutup Menu"
@@ -970,7 +1118,6 @@
         </button>
       </div>
 
-      <!-- Active Cycle Strip -->
       <div class="px-4 py-3 bg-finora-sub border-b border-finora-border space-y-2">
         <div class="flex items-center justify-between gap-2 text-xs">
           <span class="text-finora-muted font-medium">Siklus Aktif</span>
@@ -986,7 +1133,6 @@
         </button>
       </div>
 
-      <!-- Navigation -->
       <nav class="flex-1 overflow-y-auto p-3.5 space-y-1.5" aria-label="Halaman Utama">
         <button type="button" data-tab="overview" class="nav-tab-item w-full justify-start items-center gap-3 px-3.5 py-3 rounded-xl text-left">
           <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
@@ -1005,6 +1151,16 @@
           <div class="min-w-0">
             <p class="text-[13.5px] font-bold leading-tight">Finance Plan</p>
             <p class="text-[11px] opacity-75 mt-0.5 leading-snug">Pos anggaran &amp; estafet</p>
+          </div>
+        </button>
+
+        <button type="button" data-tab="vault" class="nav-tab-item w-full justify-start items-center gap-3 px-3.5 py-3 rounded-xl text-left">
+          <svg class="w-[18px] h-[18px]" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" />
+          </svg>
+          <div class="min-w-0">
+            <p class="text-[13.5px] font-bold leading-tight">Berankas Keuangan</p>
+            <p class="text-[11px] opacity-75 mt-0.5 leading-snug">Darurat, tabungan &amp; tujuan</p>
           </div>
         </button>
 
@@ -1029,7 +1185,6 @@
         </button>
       </nav>
 
-      <!-- Drawer Footer -->
       <div class="p-4 border-t border-finora-border bg-finora-sub space-y-2 pb-7">
         <button id="btn-drawer-tx" type="button"
           class="w-full min-h-[42px] px-4 rounded-xl bg-finora-navy text-white text-sm font-bold">
@@ -1057,6 +1212,126 @@
         </button>
       </div>
     </aside>
+  </div>
+
+  <!-- ================= MODAL: TAMBAH / EDIT POS BERANKAS KEUANGAN ================= -->
+  <div id="modal-vault-bucket" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="flex items-center justify-between mb-4">
+        <h3 id="modal-vault-bucket-title" class="text-lg font-extrabold text-finora-text">Pos Berankas Baru</h3>
+        <button type="button" class="close-modal w-9 h-9 rounded-xl text-finora-muted hover:bg-slate-100">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="form-vault-bucket" class="space-y-3.5">
+        <input type="hidden" id="vault-bucket-id" />
+
+        <div>
+          <label for="vault-bucket-type" class="block text-xs font-bold text-finora-muted mb-1.5">Jenis Brankas</label>
+          <select id="vault-bucket-type" class="fin-input w-full h-11 px-3.5 text-sm font-semibold">
+            <option value="emergency">Dana Darurat</option>
+            <option value="goal">Tabungan / Tujuan Keuangan</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="vault-bucket-name" class="block text-xs font-bold text-finora-muted mb-1.5">Nama Pos / Tujuan</label>
+          <input id="vault-bucket-name" type="text" required placeholder="Contoh: Dana Darurat, Laptop / Kerja, Liburan..."
+            class="fin-input w-full h-11 px-3.5 text-sm font-semibold" />
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label for="vault-bucket-balance" class="block text-xs font-bold text-finora-muted mb-1.5">Saldo Awal (Rp)</label>
+            <input id="vault-bucket-balance" type="number" min="0" step="1000" placeholder="0"
+              class="fin-input tabular-nums w-full h-11 px-3 text-sm font-bold" />
+          </div>
+          <div>
+            <label for="vault-bucket-target" class="block text-xs font-bold text-finora-muted mb-1.5">Target Nominal (Rp)</label>
+            <input id="vault-bucket-target" type="number" min="0" step="1000" placeholder="0 (opsional)"
+              class="fin-input tabular-nums w-full h-11 px-3 text-sm font-bold" />
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2.5 pt-2">
+          <button type="button" class="close-modal flex-1 min-h-[44px] rounded-xl bg-slate-100 text-finora-text text-sm font-bold">Batal</button>
+          <button type="submit" class="flex-1 min-h-[44px] rounded-xl bg-finora-navy hover:bg-finora-navy2 text-white text-sm font-bold">Simpan</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ================= MODAL: SETOR / TARIK BERANKAS KEUANGAN ================= -->
+  <div id="modal-vault-tx" class="modal-backdrop hidden">
+    <div class="modal-card">
+      <div class="flex items-center justify-between mb-3">
+        <h3 id="modal-vault-tx-title" class="text-lg font-extrabold text-finora-text">Setor ke Berankas</h3>
+        <button type="button" class="close-modal w-9 h-9 rounded-xl text-finora-muted hover:bg-slate-100">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+        </button>
+      </div>
+
+      <form id="form-vault-tx" class="space-y-3.5">
+        <div class="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-slate-100 border border-slate-200">
+          <button type="button" id="vault-mode-deposit" class="min-h-[36px] rounded-lg text-xs font-bold bg-emerald-600 text-white">+ Setor Dana</button>
+          <button type="button" id="vault-mode-withdraw" class="min-h-[36px] rounded-lg text-xs font-bold text-finora-muted">- Tarik / Pakai</button>
+        </div>
+        <input type="hidden" id="vault-tx-mode" value="deposit" />
+
+        <div>
+          <label for="vault-tx-bucket" class="block text-xs font-bold text-finora-muted mb-1">Pilih Pos Berankas</label>
+          <select id="vault-tx-bucket" class="fin-input w-full h-10 px-3 text-sm font-semibold"></select>
+        </div>
+
+        <div id="vault-source-wrap">
+          <label for="vault-tx-source" class="block text-xs font-bold text-finora-muted mb-1">Sumber Dana</label>
+          <select id="vault-tx-source" class="fin-input w-full h-10 px-3 text-sm font-semibold">
+            <option value="Komisi / Freelance">Komisi / Freelance</option>
+            <option value="Gaji / Bulanan">Gaji / Bulanan</option>
+            <option value="Bonus / Lainnya">Bonus / Lainnya</option>
+            <option value="Buffer Dana">Buffer Dana</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="vault-tx-amount" class="block text-xs font-bold text-finora-muted mb-1">Nominal (Rp)</label>
+          <input id="vault-tx-amount" type="number" min="1" step="1" required placeholder="0"
+            class="fin-input tabular-nums w-full h-11 px-3 text-lg font-extrabold" />
+          <div class="grid grid-cols-3 gap-1.5 mt-2">
+            <button type="button" data-vadd="25000" class="vault-quick-add min-h-[32px] rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">+25rb</button>
+            <button type="button" data-vadd="50000" class="vault-quick-add min-h-[32px] rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">+50rb</button>
+            <button type="button" data-vadd="100000" class="vault-quick-add min-h-[32px] rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">+100rb</button>
+            <button type="button" data-vadd="250000" class="vault-quick-add min-h-[32px] rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">+250rb</button>
+            <button type="button" data-vadd="500000" class="vault-quick-add min-h-[32px] rounded-lg bg-emerald-50 text-emerald-700 border border-emerald-200 text-xs font-bold">+500rb</button>
+            <button type="button" id="btn-vault-reset-amt" class="min-h-[32px] rounded-lg bg-slate-100 text-finora-muted text-xs font-bold border border-slate-200">Reset</button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-2 gap-2.5">
+          <div>
+            <label for="vault-tx-date" class="block text-xs font-bold text-finora-muted mb-1">Tanggal</label>
+            <input id="vault-tx-date" type="date" required class="fin-input w-full h-10 px-2.5 text-xs sm:text-sm font-medium" />
+          </div>
+          <div>
+            <label for="vault-tx-note" class="block text-xs font-bold text-finora-muted mb-1">Catatan (Opsional)</label>
+            <input id="vault-tx-note" type="text" placeholder="Contoh: Freelance desain..." class="fin-input w-full h-10 px-2.5 text-xs sm:text-sm font-medium" />
+          </div>
+        </div>
+
+        <label class="fin-tile p-3 flex items-start gap-2.5 cursor-pointer">
+          <input id="vault-tx-record-daily" type="checkbox" class="fin-checkbox mt-0.5" checked />
+          <span class="text-[11px] text-finora-muted leading-snug">
+            Catat juga ke <strong class="text-finora-text">Catatan Harian</strong> siklus aktif agar riwayat arus kas periode ini tercatat rapi.
+          </span>
+        </label>
+
+        <div class="flex items-center gap-2.5 pt-1">
+          <button type="button" class="close-modal flex-1 min-h-[44px] rounded-xl bg-slate-100 text-finora-text text-sm font-bold">Batal</button>
+          <button type="submit" id="btn-vault-tx-submit" class="flex-1 min-h-[44px] rounded-xl bg-finora-navy hover:bg-finora-navy2 text-white text-sm font-bold">Simpan Setoran</button>
+        </div>
+      </form>
+    </div>
   </div>
 
   <!-- ================= MODAL: MULAI SIKLUS BARU (GAJIAN MASUK) ================= -->
@@ -1088,8 +1363,8 @@
           <label class="flex items-start gap-3 cursor-pointer">
             <input id="new-cycle-dup" type="checkbox" class="fin-checkbox mt-0.5" checked />
             <div>
-              <p class="text-xs font-bold text-finora-text">Duplikat pos rencana dari siklus aktif</p>
-              <p class="text-[11px] text-finora-muted mt-0.5">Semua pos rutin &amp; pokok disalin rapi dengan centangan ter-reset.</p>
+              <p class="text-xs font-bold text-finora-text">Duplikat pos bulanan dari siklus aktif</p>
+              <p class="text-[11px] text-finora-muted mt-0.5">Pos rutin &amp; pokok disalin dengan centangan ter-reset. Berankas Keuangan otomatis lintas-siklus.</p>
             </div>
           </label>
         </div>
@@ -1099,7 +1374,7 @@
             <input id="new-cycle-pull" type="checkbox" class="fin-checkbox mt-0.5" />
             <div>
               <p id="new-cycle-pull-label" class="text-xs font-bold text-emerald-900">Tarik sisa dana ke Buffer Dana (Estafet)</p>
-              <p class="text-[11px] text-emerald-700 mt-0.5">Opsional. Kalau dibiarkan kosong, Buffer Dana tetap murni &amp; estafet bisa kamu tarik manual nanti.</p>
+              <p class="text-[11px] text-emerald-700 mt-0.5">Opsional. Bisa juga diatur manual kapan saja lewat tombol Atur Estafet.</p>
             </div>
           </label>
         </div>
@@ -1174,14 +1449,12 @@
       <form id="form-tx" class="space-y-3">
         <input type="hidden" id="tx-id" />
 
-        <!-- Type Switcher -->
         <div class="grid grid-cols-2 gap-1.5 p-1 rounded-xl bg-slate-100 border border-slate-200">
           <button type="button" id="tx-type-expense" class="min-h-[36px] rounded-lg text-xs font-bold bg-finora-navy text-white">Pengeluaran</button>
           <button type="button" id="tx-type-income" class="min-h-[36px] rounded-lg text-xs font-bold text-finora-muted">Pemasukan</button>
         </div>
         <input type="hidden" id="tx-type" value="expense" />
 
-        <!-- Category Select -->
         <div id="tx-category-wrap">
           <label for="tx-category" class="block text-xs font-bold text-finora-muted mb-1">Kategori</label>
           <select id="tx-category" class="fin-input w-full h-10 px-3 text-sm font-semibold">
@@ -1191,21 +1464,18 @@
             <option value="cicilan">Cicilan</option>
             <option value="iuran">Iuran</option>
             <option value="langganan">Langganan</option>
-            <option value="investasi">Investasi / Tabungan</option>
           </select>
           <p id="tx-buffer-hint" class="hidden mt-1.5 px-3 py-1.5 rounded-lg bg-sky-50 border border-sky-200 text-[11px] font-semibold text-sky-800"></p>
         </div>
 
-        <!-- Linked Pos Pokok Select -->
         <div id="tx-pos-select-wrap">
           <label for="tx-pos" class="block text-xs font-bold text-finora-muted mb-1">Pos Pengeluaran Pokok</label>
           <select id="tx-pos" class="fin-input w-full h-10 px-3 text-sm font-semibold"></select>
         </div>
 
-        <!-- Custom Name -->
         <div id="tx-custom-name-wrap" class="hidden">
           <label for="tx-custom-name" class="block text-xs font-bold text-finora-muted mb-1">Nama Pengeluaran / Sumber</label>
-          <input id="tx-custom-name" type="text" placeholder="Contoh: Service motor, Kado, Bonus..."
+          <input id="tx-custom-name" type="text" placeholder="Contoh: Service motor, Komisi desain..."
             class="fin-input w-full h-10 px-3 text-sm font-semibold" />
         </div>
 
@@ -1289,7 +1559,6 @@
         </button>
       </div>
 
-      <!-- CLOUD SYNC SECTION -->
       <div class="fin-tile p-4 mb-4 space-y-3 border-blue-200/80">
         <div class="flex items-center justify-between gap-2">
           <div class="flex items-center gap-2 min-w-0">
@@ -1356,7 +1625,6 @@
         </div>
       </div>
 
-      <!-- LOCAL BACKUP & RESET SECTION -->
       <div class="space-y-2.5">
         <button id="btn-export-json" type="button"
           class="w-full min-h-[42px] px-4 rounded-xl bg-finora-sub hover:bg-slate-100 text-finora-text border border-finora-border text-sm font-bold">
@@ -1404,7 +1672,7 @@
             Reset Semua Data
           </button>
           <div id="reset-confirm-box" class="hidden p-3.5 rounded-xl bg-rose-50 border border-rose-200 space-y-2.5">
-            <p class="text-xs font-semibold text-rose-900 leading-relaxed">Yakin hapus seluruh data semua siklus? Pastikan sudah Export cadangan dulu.</p>
+            <p class="text-xs font-semibold text-rose-900 leading-relaxed">Yakin hapus seluruh data semua siklus &amp; Berankas? Pastikan sudah Export cadangan dulu.</p>
             <div class="flex gap-2">
               <button id="btn-reset-cancel" type="button" class="flex-1 min-h-[36px] rounded-xl bg-white text-finora-text border border-slate-200 text-xs font-bold">Batal</button>
               <button id="btn-reset-confirm" type="button" class="flex-1 min-h-[36px] rounded-xl bg-rose-600 text-white text-xs font-bold">Ya, Hapus Semua</button>
@@ -1440,8 +1708,7 @@
         { key: 'pokok', label: 'Pengeluaran Pokok', short: 'Pokok', hasCheckbox: false, isIncome: false, color: '#0284C7', badgeBg: '#F0F9FF', badgeText: '#0369A1' },
         { key: 'cicilan', label: 'Cicilan', short: 'Cicil', hasCheckbox: true, isIncome: false, color: '#D97706', badgeBg: '#FFFBEB', badgeText: '#B45309' },
         { key: 'iuran', label: 'Iuran', short: 'Iuran', hasCheckbox: true, isIncome: false, color: '#7C3AED', badgeBg: '#F5F3FF', badgeText: '#6D28D9' },
-        { key: 'langganan', label: 'Langganan', short: 'Langg', hasCheckbox: true, isIncome: false, color: '#DB2777', badgeBg: '#FDF2F8', badgeText: '#BE185D' },
-        { key: 'investasi', label: 'Investasi / Tabungan', short: 'Inves', hasCheckbox: true, isIncome: false, color: '#059669', badgeBg: '#ECFDF5', badgeText: '#047857' }
+        { key: 'langganan', label: 'Langganan', short: 'Langg', hasCheckbox: true, isIncome: false, color: '#DB2777', badgeBg: '#FDF2F8', badgeText: '#BE185D' }
       ];
 
       const BUFFER_CAT = {
@@ -1455,18 +1722,31 @@
         badgeText: '#0369A1'
       };
 
-      const ALL_CATS_MAP = Object.fromEntries([...CATEGORIES, BUFFER_CAT].map(c => [c.key, c]));
+      const VAULT_CAT = {
+        key: 'berankas',
+        label: 'Berankas Keuangan',
+        short: 'Berankas',
+        hasCheckbox: false,
+        isIncome: false,
+        color: '#0D9488',
+        badgeBg: '#CCFBF1',
+        badgeText: '#0F766E'
+      };
+
+      const ALL_CATS_MAP = Object.fromEntries([...CATEGORIES, BUFFER_CAT, VAULT_CAT].map(c => [c.key, c]));
 
       const TAB_TITLES = {
         overview: 'Overview',
         plan: 'Finance Plan',
+        vault: 'Berankas Keuangan',
         daily: 'Catatan Harian',
         analytics: 'Analisa'
       };
 
       const TAB_SUBTITLES = {
         overview: 'Ringkasan saldo & Buffer Dana',
-        plan: 'Susun pos anggaran & estafet manual',
+        plan: 'Susun pos bulanan & estafet manual',
+        vault: 'Dana darurat, tabungan & tujuan lintas-siklus',
         daily: 'Catat pengeluaran & riwayat siklus',
         analytics: 'Komposisi realisasi & rencana'
       };
@@ -1587,7 +1867,22 @@
         el._timer = setTimeout(() => el.classList.add('hidden'), 2600);
       }
 
-      // ================= CYCLE CREATION & STATE NORMALIZATION =================
+      // ================= BERANKAS KEUANGAN HELPERS =================
+      function createDefaultVault() {
+        return {
+          buckets: [
+            {
+              id: 'vault_darurat_default',
+              type: 'emergency',
+              name: 'Dana Darurat',
+              balance: 0,
+              target: 0
+            }
+          ],
+          logs: []
+        };
+      }
+
       function createEmptyCycle(startDateISO, customLabel = '', customId = null) {
         const startISO = startDateISO || todayLocalISO();
         const d = parseISODate(startISO);
@@ -1606,8 +1901,7 @@
             pokok: [],
             cicilan: [],
             iuran: [],
-            langganan: [],
-            investasi: []
+            langganan: []
           },
           transactions: []
         };
@@ -1619,13 +1913,16 @@
           activeMonthId: initial.id,
           lastBackup: null,
           updatedAt: null,
-          wishlist: [],
+          vault: createDefaultVault(),
           months: { [initial.id]: initial }
         };
       }
 
       function hasMeaningfulData(st) {
         if (!st || !st.months) return false;
+        if (st.vault && Array.isArray(st.vault.buckets)) {
+          if (st.vault.buckets.some(b => (Number(b.balance) || 0) > 0 || (Number(b.target) || 0) > 0)) return true;
+        }
         return Object.values(st.months).some(m => {
           if ((Number(m.rolloverIn) || 0) > 0) return true;
           if (Array.isArray(m.transactions) && m.transactions.length > 0) return true;
@@ -1648,6 +1945,23 @@
         if (!raw || typeof raw !== 'object' || !raw.months || !Object.keys(raw.months).length) {
           return createFreshState();
         }
+
+        // Normalize Berankas Keuangan & migrate legacy `investasi` items if present
+        let buckets = [];
+        let logs = [];
+        if (raw.vault && Array.isArray(raw.vault.buckets) && raw.vault.buckets.length > 0) {
+          buckets = raw.vault.buckets.map(b => ({
+            id: b.id || uid(),
+            type: b.type === 'emergency' ? 'emergency' : 'goal',
+            name: String(b.name || 'Pos Berankas'),
+            balance: Number(b.balance) || 0,
+            target: Number(b.target) || 0
+          }));
+          logs = Array.isArray(raw.vault.logs) ? raw.vault.logs.slice() : [];
+        } else {
+          buckets = createDefaultVault().buckets;
+        }
+
         const normalizedMonths = {};
         Object.keys(raw.months).forEach(id => {
           const m = raw.months[id] || {};
@@ -1674,11 +1988,33 @@
               : [];
           });
 
+          // Migrate legacy `investasi` plan items into Berankas Keuangan buckets cleanly
+          if (Array.isArray(sourceCats.investasi) && sourceCats.investasi.length > 0) {
+            sourceCats.investasi.forEach(inv => {
+              const invName = String(inv.name || 'Tabungan / Tujuan').trim();
+              const invAmt = Number(inv.amount) || 0;
+              const isEmerg = invName.toLowerCase().includes('darurat');
+              const existing = buckets.find(b => b.name.toLowerCase() === invName.toLowerCase());
+              if (existing) {
+                if (inv.checked && invAmt > 0) existing.balance += invAmt;
+                if (invAmt > existing.target) existing.target = invAmt;
+              } else {
+                buckets.push({
+                  id: uid(),
+                  type: isEmerg ? 'emergency' : 'goal',
+                  name: invName,
+                  balance: inv.checked ? invAmt : 0,
+                  target: invAmt
+                });
+              }
+            });
+          }
+
           const transactions = Array.isArray(m.transactions)
             ? m.transactions.map(t => ({
                 id: t.id || uid(),
                 date: t.date || startDate,
-                category: t.category || 'pokok',
+                category: t.category === 'investasi' ? 'berankas' : (t.category || 'pokok'),
                 planItemId: t.planItemId || t.itemId || t.posId || '',
                 name: t.name || t.itemName || 'Transaksi',
                 amount: Number(t.amount) || 0,
@@ -1709,7 +2045,7 @@
           activeMonthId,
           lastBackup: raw.lastBackup || null,
           updatedAt: raw.updatedAt || null,
-          wishlist: Array.isArray(raw.wishlist) ? raw.wishlist : [],
+          vault: { buckets, logs },
           months: normalizedMonths
         };
       }
@@ -2051,7 +2387,7 @@
         }
       }
 
-      // ================= CYCLE NAVIGATION HELPERS =================
+      // ================= CYCLE & METRICS =================
       function getActiveCycle() {
         return state.months[state.activeMonthId];
       }
@@ -2063,7 +2399,6 @@
         return null;
       }
 
-      // ================= SYNC ROUTINE CHECKBOX -> TRANSACTIONS =================
       function syncPlanCheckToTransaction(cycle, catKey, item) {
         const idx = cycle.transactions.findIndex(t => t.fromPlanCheck && t.planItemId === item.id);
         if (item.checked) {
@@ -2088,7 +2423,6 @@
         }
       }
 
-      // ================= CALCULATIONS (INCLUDING BUFFER DANA) =================
       function getPokokSpent(cycle, itemId) {
         return (cycle.transactions || [])
           .filter(t => t.category === 'pokok' && t.planItemId === itemId)
@@ -2101,10 +2435,44 @@
           .reduce((sum, t) => sum + (Number(t.amount) || 0), 0);
       }
 
+      function getVaultSummary(cycle) {
+        const buckets = (state.vault && Array.isArray(state.vault.buckets)) ? state.vault.buckets : [];
+        const totalBalance = buckets.reduce((s, b) => s + (Number(b.balance) || 0), 0);
+        const totalTarget = buckets.reduce((s, b) => s + (Number(b.target) || 0), 0);
+        const emergencyBalance = buckets
+          .filter(b => b.type === 'emergency')
+          .reduce((s, b) => s + (Number(b.balance) || 0), 0);
+        const emergencyTarget = buckets
+          .filter(b => b.type === 'emergency')
+          .reduce((s, b) => s + (Number(b.target) || 0), 0);
+        const goalBuckets = buckets.filter(b => b.type !== 'emergency');
+        const goalsBalance = goalBuckets.reduce((s, b) => s + (Number(b.balance) || 0), 0);
+
+        const logs = (state.vault && Array.isArray(state.vault.logs)) ? state.vault.logs : [];
+        const cycleIn = logs
+          .filter(l => l.cycleId === cycle.id && l.mode === 'deposit')
+          .reduce((s, l) => s + (Number(l.amount) || 0), 0);
+        const cycleOut = logs
+          .filter(l => l.cycleId === cycle.id && l.mode === 'withdraw')
+          .reduce((s, l) => s + (Number(l.amount) || 0), 0);
+
+        return {
+          buckets,
+          logs,
+          totalBalance,
+          totalTarget,
+          emergencyBalance,
+          emergencyTarget,
+          goalsBalance,
+          goalsCount: goalBuckets.length,
+          cycleIn,
+          cycleOut
+        };
+      }
+
       function getCycleMetrics(cycle) {
         const items = cycle.items || {};
         const sumCat = key => (items[key] || []).reduce((s, i) => s + (Number(i.amount) || 0), 0);
-        const sumChecked = key => (items[key] || []).filter(i => i.checked).reduce((s, i) => s + (Number(i.amount) || 0), 0);
 
         const incomePlanned = sumCat('pemasukan');
         const extraIncomeTx = (cycle.transactions || [])
@@ -2112,15 +2480,10 @@
           .reduce((s, t) => s + (Number(t.amount) || 0), 0);
         const totalIncome = incomePlanned + extraIncomeTx;
 
-        const expenseKeys = ['tetap', 'pokok', 'cicilan', 'iuran', 'langganan', 'investasi'];
+        const expenseKeys = ['tetap', 'pokok', 'cicilan', 'iuran', 'langganan'];
         const totalPlannedExpense = expenseKeys.reduce((s, k) => s + sumCat(k), 0);
 
-        const investPlanned = sumCat('investasi');
-        const investRecorded = sumChecked('investasi') + (cycle.transactions || [])
-          .filter(t => t.category === 'investasi' && !t.fromPlanCheck)
-          .reduce((s, t) => s + (Number(t.amount) || 0), 0);
-
-        const routineKeys = ['pemasukan', 'tetap', 'cicilan', 'iuran', 'langganan', 'investasi'];
+        const routineKeys = ['pemasukan', 'tetap', 'cicilan', 'iuran', 'langganan'];
         let routineTotalCount = 0;
         let routineCheckedCount = 0;
         routineKeys.forEach(k => {
@@ -2141,14 +2504,13 @@
         const bufferSpent = getCategoryActual(cycle, 'buffer');
         const bufferRemaining = bufferTotalBudget - bufferSpent;
 
+        const vault = getVaultSummary(cycle);
         const remainingBudget = totalIncome + rolloverIn - totalSpent;
         const totalItemsCount = Object.values(items).reduce((s, arr) => s + (arr ? arr.length : 0), 0);
 
         return {
           incomePlanned: totalIncome,
           totalPlannedExpense,
-          investPlanned,
-          investRecorded,
           routineTotalCount,
           routineCheckedCount,
           totalSpent,
@@ -2159,7 +2521,8 @@
           bufferOverPlan,
           bufferTotalBudget,
           bufferSpent,
-          bufferRemaining
+          bufferRemaining,
+          vault
         };
       }
 
@@ -2201,7 +2564,7 @@
       }
 
       function closeAllModals() {
-        ['modal-new-cycle', 'modal-plan-item', 'modal-tx', 'modal-rollover', 'modal-data'].forEach(id => {
+        ['modal-new-cycle', 'modal-plan-item', 'modal-tx', 'modal-rollover', 'modal-vault-bucket', 'modal-vault-tx', 'modal-data'].forEach(id => {
           const el = document.getElementById(id);
           el.classList.add('hidden');
           el.classList.remove('flex');
@@ -2209,6 +2572,61 @@
         document.getElementById('reset-confirm-box').classList.add('hidden');
         document.getElementById('reset-month-confirm-box').classList.add('hidden');
         document.getElementById('delete-cycle-confirm-box').classList.add('hidden');
+      }
+
+      function openVaultBucketModal(bucketId = null) {
+        const buckets = (state.vault && state.vault.buckets) || [];
+        document.getElementById('vault-bucket-id').value = bucketId || '';
+        if (bucketId) {
+          const b = buckets.find(x => x.id === bucketId);
+          document.getElementById('modal-vault-bucket-title').textContent = 'Edit Pos Berankas';
+          document.getElementById('vault-bucket-type').value = b ? b.type : 'goal';
+          document.getElementById('vault-bucket-name').value = b ? b.name : '';
+          document.getElementById('vault-bucket-balance').value = b ? b.balance : 0;
+          document.getElementById('vault-bucket-target').value = b ? b.target : 0;
+        } else {
+          document.getElementById('modal-vault-bucket-title').textContent = 'Pos / Tujuan Berankas Baru';
+          document.getElementById('vault-bucket-type').value = 'goal';
+          document.getElementById('vault-bucket-name').value = '';
+          document.getElementById('vault-bucket-balance').value = '';
+          document.getElementById('vault-bucket-target').value = '';
+        }
+        openModal('modal-vault-bucket');
+      }
+
+      function updateVaultTxModeUI() {
+        const mode = document.getElementById('vault-tx-mode').value;
+        const isDeposit = mode === 'deposit';
+        document.getElementById('modal-vault-tx-title').textContent = isDeposit ? 'Setor ke Berankas' : 'Tarik / Pakai Berankas';
+        document.getElementById('vault-mode-deposit').className = `min-h-[36px] rounded-lg text-xs font-bold ${isDeposit ? 'bg-emerald-600 text-white' : 'text-finora-muted'}`;
+        document.getElementById('vault-mode-withdraw').className = `min-h-[36px] rounded-lg text-xs font-bold ${!isDeposit ? 'bg-rose-600 text-white' : 'text-finora-muted'}`;
+        document.getElementById('vault-source-wrap').classList.toggle('hidden', !isDeposit);
+        document.getElementById('btn-vault-tx-submit').textContent = isDeposit ? 'Simpan Setoran' : 'Catat Penarikan';
+      }
+
+      function openVaultTxModal(mode = 'deposit', preselectBucketId = null) {
+        const buckets = (state.vault && state.vault.buckets) || [];
+        if (!buckets.length) {
+          state.vault = createDefaultVault();
+        }
+        const activeBuckets = state.vault.buckets;
+        const sel = document.getElementById('vault-tx-bucket');
+        sel.innerHTML = activeBuckets.map(b =>
+          `<option value="${b.id}">${escapeHtml(b.name)} (Saldo: ${formatRp(b.balance)})</option>`
+        ).join('');
+
+        if (preselectBucketId && activeBuckets.some(b => b.id === preselectBucketId)) {
+          sel.value = preselectBucketId;
+        }
+        document.getElementById('vault-tx-mode').value = mode;
+        document.getElementById('vault-tx-source').value = 'Komisi / Freelance';
+        document.getElementById('vault-tx-amount').value = '';
+        document.getElementById('vault-tx-date').value = todayLocalISO();
+        document.getElementById('vault-tx-note').value = '';
+        document.getElementById('vault-tx-record-daily').checked = true;
+
+        updateVaultTxModeUI();
+        openModal('modal-vault-tx');
       }
 
       function openNewCycleModal() {
@@ -2318,7 +2736,7 @@
         const m = getCycleMetrics(cycle);
         const rangeText = formatCycleRange(cycle);
 
-        document.getElementById('overview-onboarding').classList.toggle('hidden', m.totalItemsCount > 0 || cycle.transactions.length > 0);
+        document.getElementById('overview-onboarding').classList.toggle('hidden', m.totalItemsCount > 0 || cycle.transactions.length > 0 || m.vault.totalBalance > 0);
 
         document.getElementById('hero-cycle-pill').textContent = cycle.label;
         document.getElementById('hero-cycle-range').textContent = rangeText;
@@ -2341,14 +2759,14 @@
         const spentPct = m.incomePlanned > 0 ? Math.round((m.totalSpent / m.incomePlanned) * 100) : 0;
         document.getElementById('kpi-spent-pct').textContent = `${spentPct}% dari pemasukan`;
 
-        document.getElementById('kpi-invest').textContent = formatRp(m.investPlanned);
-        document.getElementById('kpi-invest-sub').textContent = `Tercatat: ${formatRp(m.investRecorded)}`;
+        document.getElementById('kpi-vault-total').textContent = formatRp(m.vault.totalBalance);
+        document.getElementById('kpi-vault-sub').textContent = `Darurat: ${formatCompactRp(m.vault.emergencyBalance)}`;
 
         document.getElementById('kpi-routine').textContent = `${m.routineCheckedCount} / ${m.routineTotalCount}`;
         const routinePct = m.routineTotalCount > 0 ? Math.round((m.routineCheckedCount / m.routineTotalCount) * 100) : 0;
         document.getElementById('kpi-routine-sub').textContent = `${routinePct}% tercatat`;
 
-        // Pengeluaran Pokok Radar
+        // Radar Pengeluaran Pokok
         const pokokEl = document.getElementById('overview-pokok-list');
         const pokokItems = cycle.items.pokok || [];
         if (!pokokItems.length) {
@@ -2392,7 +2810,7 @@
           }).join('');
         }
 
-        // Buffer Dana Card in Overview
+        // Buffer Dana
         const remEl = document.getElementById('overview-buffer-remaining');
         remEl.textContent = formatRp(m.bufferRemaining);
         remEl.className = `tabular-nums text-2xl font-extrabold mt-0.5 ${m.bufferRemaining < 0 ? 'text-rose-600' : 'text-finora-navy'}`;
@@ -2420,10 +2838,10 @@
           .filter(t => t.category === 'buffer')
           .slice()
           .sort((a, b) => (b.date || '').localeCompare(a.date || '') || b.id.localeCompare(a.id))
-          .slice(0, 4);
+          .slice(0, 3);
 
         if (!bufTxs.length) {
-          bufRecentEl.innerHTML = `<div class="flex-1 flex items-center justify-center py-3"><p class="text-xs text-finora-muted text-center">Belum ada pengeluaran dari Buffer Dana.</p></div>`;
+          bufRecentEl.innerHTML = `<div class="flex-1 flex items-center justify-center py-2"><p class="text-xs text-finora-muted text-center">Belum ada pengeluaran dari Buffer Dana.</p></div>`;
         } else {
           bufRecentEl.innerHTML = bufTxs.map(t => `
             <div class="fin-tile flex items-center justify-between gap-3 px-3.5 py-2.5">
@@ -2434,6 +2852,43 @@
               <span class="tabular-nums text-xs font-extrabold text-rose-600 flex-shrink-0">-${formatRp(t.amount)}</span>
             </div>
           `).join('');
+        }
+
+        // Berankas Snapshot on Overview
+        const ovVaultEl = document.getElementById('overview-vault-list');
+        if (!m.vault.buckets.length) {
+          ovVaultEl.innerHTML = `<p class="text-xs text-finora-muted py-3 text-center lg:col-span-2">Belum ada pos di Berankas Keuangan.</p>`;
+        } else {
+          ovVaultEl.innerHTML = m.vault.buckets.slice(0, 4).map(b => {
+            const target = Number(b.target) || 0;
+            const bal = Number(b.balance) || 0;
+            const pct = target > 0 ? Math.min(100, Math.round((bal / target) * 100)) : 0;
+            return `
+              <div class="fin-tile p-3.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="min-w-0">
+                    <div class="flex items-center gap-1.5">
+                      <span class="text-sm font-bold text-finora-text truncate">${escapeHtml(b.name)}</span>
+                      <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${b.type === 'emergency' ? 'bg-rose-50 text-rose-700 border border-rose-200' : 'bg-teal-50 text-teal-700 border border-teal-200'}">
+                        ${b.type === 'emergency' ? 'Darurat' : 'Tujuan'}
+                      </span>
+                    </div>
+                    <p class="tabular-nums text-xs text-finora-muted mt-1">
+                      <strong class="text-finora-text">${formatRp(bal)}</strong>${target > 0 ? ` / ${formatRp(target)} (${pct}%)` : ''}
+                    </p>
+                  </div>
+                  <button type="button" class="btn-quick-vault-deposit min-h-[34px] px-3 rounded-xl bg-white hover:bg-emerald-50 text-emerald-700 border border-finora-border text-xs font-bold flex-shrink-0" data-id="${b.id}">
+                    + Setor
+                  </button>
+                </div>
+                ${target > 0 ? `
+                  <div class="w-full h-1.5 rounded-full bg-slate-200/80 mt-2.5 overflow-hidden">
+                    <div class="h-full rounded-full bg-teal-500" style="width: ${pct}%"></div>
+                  </div>
+                ` : ''}
+              </div>
+            `;
+          }).join('');
         }
       }
 
@@ -2454,7 +2909,7 @@
         const planWarn = document.getElementById('plan-buffer-warn');
         if (m.bufferOverPlan > 0) {
           planWarn.classList.remove('hidden');
-          planWarn.textContent = `Catatan: Total alokasi 6 kategori melebihi Pemasukan sebesar ${formatRp(m.bufferOverPlan)}.`;
+          planWarn.textContent = `Catatan: Total alokasi pos bulanan melebihi Pemasukan sebesar ${formatRp(m.bufferOverPlan)}.`;
         } else {
           planWarn.classList.add('hidden');
         }
@@ -2576,6 +3031,110 @@
         }).join('');
       }
 
+      function renderVault() {
+        const cycle = getActiveCycle();
+        const v = getVaultSummary(cycle);
+
+        document.getElementById('vault-hero-total').textContent = formatRp(v.totalBalance);
+        const overallPct = v.totalTarget > 0 ? Math.min(100, Math.round((v.totalBalance / v.totalTarget) * 100)) : 0;
+        document.getElementById('vault-hero-target-sub').textContent = v.totalTarget > 0
+          ? `Total Target: ${formatRp(v.totalTarget)} (${overallPct}%)`
+          : 'Belum ada target nominal (opsional)';
+        document.getElementById('vault-hero-bar').style.width = `${v.totalTarget > 0 ? overallPct : (v.totalBalance > 0 ? 35 : 0)}%`;
+
+        document.getElementById('vault-kpi-emergency').textContent = formatRp(v.emergencyBalance);
+        document.getElementById('vault-kpi-emergency-target').textContent = v.emergencyTarget > 0
+          ? `Target: ${formatRp(v.emergencyTarget)}`
+          : 'Penyangga darurat';
+
+        document.getElementById('vault-kpi-goals').textContent = formatRp(v.goalsBalance);
+        document.getElementById('vault-kpi-goals-count').textContent = `${v.goalsCount} pos tujuan`;
+
+        document.getElementById('vault-kpi-cycle-in').textContent = formatRp(v.cycleIn);
+        document.getElementById('vault-kpi-cycle-out').textContent = formatRp(v.cycleOut);
+
+        const bucketsEl = document.getElementById('vault-buckets-list');
+        if (!v.buckets.length) {
+          bucketsEl.innerHTML = `<div class="fin-tile flex-1 flex items-center justify-center p-6"><p class="text-xs text-finora-muted text-center">Belum ada pos di Berankas Keuangan.</p></div>`;
+        } else {
+          bucketsEl.innerHTML = v.buckets.map(b => {
+            const bal = Number(b.balance) || 0;
+            const target = Number(b.target) || 0;
+            const pct = target > 0 ? Math.min(100, Math.round((bal / target) * 100)) : 0;
+            const isEmerg = b.type === 'emergency';
+
+            return `
+              <div class="fin-tile p-4">
+                <div class="flex items-start justify-between gap-2.5">
+                  <div class="min-w-0">
+                    <div class="flex flex-wrap items-center gap-1.5">
+                      <span class="text-sm font-extrabold text-finora-text truncate">${escapeHtml(b.name)}</span>
+                      <span class="px-2 py-0.5 rounded-full text-[10px] font-bold ${isEmerg ? 'bg-rose-50 text-rose-700 border border-rose-200' : 'bg-teal-50 text-teal-700 border border-teal-200'}">
+                        ${isEmerg ? 'Dana Darurat' : 'Tujuan'}
+                      </span>
+                    </div>
+                    <p class="tabular-nums text-base font-extrabold text-finora-navy mt-1">
+                      ${formatRp(bal)}
+                      ${target > 0 ? `<span class="text-xs font-semibold text-finora-muted"> / ${formatRp(target)} (${pct}%)</span>` : ''}
+                    </p>
+                  </div>
+
+                  <div class="flex items-center gap-1 flex-shrink-0">
+                    <button type="button" class="btn-vault-deposit min-h-[34px] px-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-bold" data-id="${b.id}">
+                      + Setor
+                    </button>
+                    <button type="button" class="btn-vault-withdraw min-h-[34px] px-2.5 rounded-xl bg-white hover:bg-rose-50 text-rose-600 border border-finora-border text-xs font-bold" data-id="${b.id}">
+                      Tarik
+                    </button>
+                    <button type="button" class="btn-edit-vault-bucket w-8 h-8 rounded-lg text-finora-muted hover:text-finora-blue hover:bg-blue-50" data-id="${b.id}" aria-label="Edit">
+                      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+                    </button>
+                    ${!isEmerg || v.buckets.length > 1 ? `
+                      <button type="button" class="btn-del-vault-bucket w-8 h-8 rounded-lg text-finora-muted hover:text-rose-600 hover:bg-rose-50" data-id="${b.id}" aria-label="Hapus">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                      </button>
+                    ` : ''}
+                  </div>
+                </div>
+
+                ${target > 0 ? `
+                  <div class="w-full h-2 rounded-full bg-slate-200/80 mt-3 overflow-hidden">
+                    <div class="h-full rounded-full ${pct >= 100 ? 'bg-emerald-500' : 'bg-teal-500'}" style="width: ${pct}%"></div>
+                  </div>
+                ` : ''}
+              </div>
+            `;
+          }).join('');
+        }
+
+        const logsEl = document.getElementById('vault-logs-list');
+        const recentLogs = (v.logs || [])
+          .slice()
+          .sort((a, b) => (b.date || '').localeCompare(a.date || '') || String(b.id || '').localeCompare(String(a.id || '')))
+          .slice(0, 12);
+
+        if (!recentLogs.length) {
+          logsEl.innerHTML = `<div class="fin-tile flex-1 flex items-center justify-center p-6"><p class="text-xs text-finora-muted text-center">Belum ada mutasi Berankas Keuangan.</p></div>`;
+        } else {
+          logsEl.innerHTML = recentLogs.map(l => {
+            const isDep = l.mode === 'deposit';
+            return `
+              <div class="fin-tile flex items-center justify-between gap-3 p-3">
+                <div class="min-w-0">
+                  <p class="text-xs font-bold text-finora-text truncate">${escapeHtml(l.bucketName)}</p>
+                  <p class="text-[10.5px] text-finora-muted truncate">
+                    ${formatDateID(l.date)}${l.source ? ` · ${escapeHtml(l.source)}` : ''}${l.note ? ` · ${escapeHtml(l.note)}` : ''}
+                  </p>
+                </div>
+                <span class="tabular-nums text-xs font-extrabold flex-shrink-0 ${isDep ? 'text-emerald-600' : 'text-rose-600'}">
+                  ${isDep ? '+' : '-'}${formatRp(l.amount)}
+                </span>
+              </div>
+            `;
+          }).join('');
+        }
+      }
+
       function renderDaily() {
         const cycle = getActiveCycle();
         const m = getCycleMetrics(cycle);
@@ -2592,7 +3151,7 @@
           ? getMakanDailyBadgeHtml(cycle, makanItem, getPokokSpent(cycle, makanItem.id))
           : '';
 
-        const filterOpts = [{ key: 'all', label: 'Semua' }, BUFFER_CAT, ...CATEGORIES];
+        const filterOpts = [{ key: 'all', label: 'Semua' }, BUFFER_CAT, VAULT_CAT, ...CATEGORIES];
         const pillsEl = document.getElementById('daily-filter-pills');
         pillsEl.innerHTML = filterOpts.map(opt => {
           const active = dailyFilterCat === opt.key;
@@ -2699,47 +3258,54 @@
         }
 
         const expRatio = m.incomePlanned > 0 ? Math.round((m.totalSpent / m.incomePlanned) * 100) : 0;
-        const saveRatio = m.incomePlanned > 0 ? Math.round((m.investPlanned / m.incomePlanned) * 100) : 0;
+        const vaultRatio = m.incomePlanned > 0 ? Math.round((m.vault.cycleIn / m.incomePlanned) * 100) : 0;
 
         document.getElementById('an-exp-ratio').textContent = `${expRatio}%`;
         document.getElementById('an-exp-sub').textContent = `${formatRp(m.totalSpent)} / ${formatRp(m.incomePlanned)}`;
-        document.getElementById('an-save-ratio').textContent = `${saveRatio}%`;
-        document.getElementById('an-save-sub').textContent = `Rencana: ${formatRp(m.investPlanned)}`;
+        document.getElementById('an-save-ratio').textContent = `${vaultRatio}%`;
+        document.getElementById('an-save-sub').textContent = `Siklus ini: ${formatRp(m.vault.cycleIn)}`;
         document.getElementById('an-buffer-val').textContent = formatRp(m.bufferRemaining);
         document.getElementById('an-rem-val').textContent = formatRp(m.remainingBudget);
 
         renderFinoraDonutChart(cycle, m);
         renderComparisonBarChart(cycle, m);
 
-        const expCats = [...CATEGORIES.filter(c => !c.isIncome), BUFFER_CAT];
+        const expCats = [...CATEGORIES.filter(c => !c.isIncome), BUFFER_CAT, VAULT_CAT];
         const breakEl = document.getElementById('analytics-category-breakdown');
         const hasAny = expCats.some(c => {
-          const pl = c.key === 'buffer' ? m.bufferTotalBudget : (cycle.items[c.key] || []).reduce((s, i) => s + (Number(i.amount) || 0), 0);
+          const pl = c.key === 'buffer'
+            ? m.bufferTotalBudget
+            : c.key === 'berankas'
+              ? m.vault.cycleIn
+              : (cycle.items[c.key] || []).reduce((s, i) => s + (Number(i.amount) || 0), 0);
           return pl > 0 || getCategoryActual(cycle, c.key) > 0;
         });
 
         if (!hasAny) {
-          breakEl.innerHTML = `<div class="fin-tile flex-1 flex items-center justify-center p-6"><p class="text-xs text-finora-muted text-center">Belum ada rencana atau realisasi pengeluaran pada siklus ini.</p></div>`;
+          breakEl.innerHTML = `<div class="fin-tile flex-1 flex items-center justify-center p-6"><p class="text-xs text-finora-muted text-center">Belum ada rencana atau realisasi pada siklus ini.</p></div>`;
         } else {
           breakEl.innerHTML = expCats.map(c => {
+            const isVault = c.key === 'berankas';
             const planned = c.key === 'buffer'
               ? m.bufferTotalBudget
-              : (cycle.items[c.key] || []).reduce((s, i) => s + (Number(i.amount) || 0), 0);
-            const actual = getCategoryActual(cycle, c.key);
+              : isVault
+                ? m.vault.totalTarget
+                : (cycle.items[c.key] || []).reduce((s, i) => s + (Number(i.amount) || 0), 0);
+            const actual = isVault ? m.vault.totalBalance : getCategoryActual(cycle, c.key);
             const pct = planned > 0 ? Math.round((actual / planned) * 100) : (actual > 0 ? 100 : 0);
             const barWidth = Math.min(100, pct);
-            const over = actual > planned && planned > 0;
+            const over = !isVault && actual > planned && planned > 0;
 
             return `
               <div>
                 <div class="flex items-center justify-between text-xs mb-1.5 gap-2">
-                  <span class="font-bold text-finora-text truncate">${c.label}</span>
+                  <span class="font-bold text-finora-text truncate">${c.label}${isVault ? ' (Akumulasi)' : ''}</span>
                   <span class="tabular-nums text-finora-muted flex-shrink-0">
-                    <strong class="${over ? 'text-rose-600' : 'text-finora-text'}">${formatRp(actual)}</strong> / ${formatRp(planned)} (${pct}%)
+                    <strong class="${over ? 'text-rose-600' : 'text-finora-text'}">${formatRp(actual)}</strong>${planned > 0 ? ` / ${formatRp(planned)} (${pct}%)` : ''}
                   </span>
                 </div>
                 <div class="w-full h-2.5 rounded-full bg-slate-100 overflow-hidden">
-                  <div class="h-full rounded-full" style="width: ${barWidth}%; background: ${over ? '#E11D48' : c.color};"></div>
+                  <div class="h-full rounded-full" style="width: ${planned > 0 ? barWidth : (actual > 0 ? 65 : 0)}%; background: ${over ? '#E11D48' : c.color};"></div>
                 </div>
               </div>
             `;
@@ -2771,10 +3337,10 @@
         }
       }
 
-      function renderFinoraDonutChart(cycle, m) {
+      function renderFinoraDonutChart(cycle) {
         const chartEl = document.getElementById('finora-donut-chart');
         const legendEl = document.getElementById('finora-donut-legend');
-        const expCats = [...CATEGORIES.filter(c => !c.isIncome), BUFFER_CAT];
+        const expCats = [...CATEGORIES.filter(c => !c.isIncome), BUFFER_CAT, VAULT_CAT];
         const segments = expCats
           .map(c => ({ label: c.label, color: c.color, value: getCategoryActual(cycle, c.key) }))
           .filter(s => s.value > 0)
@@ -2782,7 +3348,7 @@
 
         const total = segments.reduce((sum, s) => sum + s.value, 0);
         if (!total) {
-          chartEl.innerHTML = `<p class="text-xs text-finora-muted py-8 text-center">Belum ada realisasi pengeluaran.</p>`;
+          chartEl.innerHTML = `<p class="text-xs text-finora-muted py-8 text-center">Belum ada realisasi siklus ini.</p>`;
           legendEl.innerHTML = '';
           return;
         }
@@ -2834,13 +3400,15 @@
         const tooltip = document.getElementById('chart-tooltip');
         tooltip.classList.add('hidden');
 
-        const expCats = [...CATEGORIES.filter(c => !c.isIncome), BUFFER_CAT];
+        const expCats = [...CATEGORIES.filter(c => !c.isIncome), BUFFER_CAT, VAULT_CAT];
         const dataPoints = expCats.map(c => ({
           short: c.short,
           label: c.label,
           planned: c.key === 'buffer'
             ? m.bufferTotalBudget
-            : (cycle.items[c.key] || []).reduce((s, i) => s + (Number(i.amount) || 0), 0),
+            : c.key === 'berankas'
+              ? m.vault.cycleIn
+              : (cycle.items[c.key] || []).reduce((s, i) => s + (Number(i.amount) || 0), 0),
           actual: getCategoryActual(cycle, c.key)
         }));
 
@@ -2848,11 +3416,11 @@
         const hasAny = dataPoints.some(d => d.planned > 0 || d.actual > 0);
 
         if (!hasAny) {
-          container.innerHTML = `<p class="text-xs text-finora-muted py-10 text-center">Belum ada data rencana atau realisasi pengeluaran untuk grafik.</p>`;
+          container.innerHTML = `<p class="text-xs text-finora-muted py-10 text-center">Belum ada data rencana atau realisasi untuk grafik.</p>`;
           return;
         }
 
-        const svgW = 390;
+        const svgW = 410;
         const svgH = 195;
         const padTop = 14;
         const padBottom = 28;
@@ -2871,8 +3439,8 @@
         }).join('');
 
         const slotW = chartW / dataPoints.length;
-        const barW = Math.min(13, slotW * 0.28);
-        const gap = 3.5;
+        const barW = Math.min(12, slotW * 0.28);
+        const gap = 3;
 
         const bars = dataPoints.map((d, idx) => {
           const cx = padLeft + slotW * idx + slotW / 2;
@@ -2887,7 +3455,7 @@
               <rect x="${x2}" y="${padTop}" width="${barW}" height="${chartH}" rx="4" fill="#F1F5F9" />
               <rect x="${x1}" y="${padTop + chartH - planH}" width="${barW}" height="${planH}" rx="4" fill="#2563EB" />
               <rect x="${x2}" y="${padTop + chartH - actH}" width="${barW}" height="${actH}" rx="4" fill="#10B981" />
-              <text x="${cx}" y="${svgH - 8}" text-anchor="middle" fill="#64748B" font-size="9.5" font-weight="700">${d.short}</text>
+              <text x="${cx}" y="${svgH - 8}" text-anchor="middle" fill="#64748B" font-size="9" font-weight="700">${d.short}</text>
             </g>
           `;
         }).join('');
@@ -2901,7 +3469,7 @@
 
         container.querySelectorAll('.chart-col').forEach(col => {
           col.addEventListener('click', () => {
-            tooltip.textContent = `${col.dataset.label}: Rencana ${formatCompactRp(col.dataset.plan)} · Realisasi ${formatCompactRp(col.dataset.act)}`;
+            tooltip.textContent = `${col.dataset.label}: Alokasi/Target ${formatCompactRp(col.dataset.plan)} · Realisasi ${formatCompactRp(col.dataset.act)}`;
             tooltip.classList.remove('hidden');
           });
         });
@@ -2911,6 +3479,7 @@
         renderHeaderCycle();
         renderOverview();
         renderFinancePlan();
+        renderVault();
         renderDaily();
         renderAnalytics();
       }
@@ -3021,9 +3590,6 @@
         document.getElementById('btn-drawer-new-cycle').addEventListener('click', () => { closeDrawer(); openNewCycleModal(); });
         document.getElementById('hero-btn-new-cycle').addEventListener('click', openNewCycleModal);
         document.getElementById('btn-plan-new-cycle').addEventListener('click', openNewCycleModal);
-        document.querySelectorAll('.btn-trigger-new-cycle').forEach(btn => {
-          btn.addEventListener('click', openNewCycleModal);
-        });
 
         document.getElementById('new-cycle-date').addEventListener('change', e => {
           if (!newCycleLabelManuallyEdited && e.target.value) {
@@ -3070,6 +3636,134 @@
           closeAllModals();
           renderAll();
           showToast(`${nextCycle.label} dimulai!`);
+        });
+
+        // Berankas Keuangan Triggers
+        document.getElementById('btn-vault-add-goal').addEventListener('click', () => openVaultBucketModal(null));
+        document.getElementById('btn-vault-quick-deposit').addEventListener('click', () => openVaultTxModal('deposit', null));
+
+        document.getElementById('vault-mode-deposit').addEventListener('click', () => {
+          document.getElementById('vault-tx-mode').value = 'deposit';
+          updateVaultTxModeUI();
+        });
+        document.getElementById('vault-mode-withdraw').addEventListener('click', () => {
+          document.getElementById('vault-tx-mode').value = 'withdraw';
+          updateVaultTxModeUI();
+        });
+
+        document.querySelectorAll('.vault-quick-add').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const input = document.getElementById('vault-tx-amount');
+            input.value = (Number(input.value) || 0) + Number(btn.dataset.vadd);
+          });
+        });
+        document.getElementById('btn-vault-reset-amt').addEventListener('click', () => {
+          document.getElementById('vault-tx-amount').value = '';
+        });
+
+        document.getElementById('form-vault-bucket').addEventListener('submit', e => {
+          e.preventDefault();
+          if (!state.vault) state.vault = createDefaultVault();
+          const id = document.getElementById('vault-bucket-id').value;
+          const type = document.getElementById('vault-bucket-type').value === 'emergency' ? 'emergency' : 'goal';
+          const name = document.getElementById('vault-bucket-name').value.trim();
+          const balance = Math.max(0, Number(document.getElementById('vault-bucket-balance').value) || 0);
+          const target = Math.max(0, Number(document.getElementById('vault-bucket-target').value) || 0);
+          if (!name) return;
+
+          if (id) {
+            const b = state.vault.buckets.find(x => x.id === id);
+            if (b) {
+              b.type = type;
+              b.name = name;
+              b.balance = balance;
+              b.target = target;
+            }
+          } else {
+            state.vault.buckets.push({ id: uid(), type, name, balance, target });
+          }
+
+          saveState();
+          closeAllModals();
+          renderAll();
+          showToast('Pos Berankas tersimpan');
+        });
+
+        document.getElementById('form-vault-tx').addEventListener('submit', e => {
+          e.preventDefault();
+          if (!state.vault) state.vault = createDefaultVault();
+          const mode = document.getElementById('vault-tx-mode').value;
+          const bucketId = document.getElementById('vault-tx-bucket').value;
+          const source = document.getElementById('vault-tx-source').value;
+          const amount = Math.max(1, Number(document.getElementById('vault-tx-amount').value) || 0);
+          const date = document.getElementById('vault-tx-date').value || todayLocalISO();
+          const note = document.getElementById('vault-tx-note').value.trim();
+          const recordDaily = document.getElementById('vault-tx-record-daily').checked;
+
+          const bucket = state.vault.buckets.find(b => b.id === bucketId);
+          if (!bucket) return;
+
+          if (mode === 'deposit') {
+            bucket.balance = (Number(bucket.balance) || 0) + amount;
+          } else {
+            bucket.balance = Math.max(0, (Number(bucket.balance) || 0) - amount);
+          }
+
+          state.vault.logs.push({
+            id: uid(),
+            cycleId: state.activeMonthId,
+            bucketId: bucket.id,
+            bucketName: bucket.name,
+            mode,
+            source: mode === 'deposit' ? source : 'Penarikan',
+            amount,
+            date,
+            note
+          });
+
+          if (recordDaily) {
+            const cycle = getActiveCycle();
+            cycle.transactions.push({
+              id: uid(),
+              date,
+              category: 'berankas',
+              planItemId: bucket.id,
+              name: `${mode === 'deposit' ? 'Setor' : 'Tarik'} ${bucket.name}`,
+              amount,
+              note: note || (mode === 'deposit' ? `Sumber: ${source}` : 'Penarikan Berankas'),
+              fromPlanCheck: false
+            });
+          }
+
+          saveState();
+          closeAllModals();
+          renderAll();
+          showToast(mode === 'deposit' ? `Tersimpan ke ${bucket.name}` : `Ditarik dari ${bucket.name}`);
+        });
+
+        document.getElementById('vault-buckets-list').addEventListener('click', e => {
+          const depBtn = e.target.closest('.btn-vault-deposit');
+          if (depBtn) { openVaultTxModal('deposit', depBtn.dataset.id); return; }
+
+          const witBtn = e.target.closest('.btn-vault-withdraw');
+          if (witBtn) { openVaultTxModal('withdraw', witBtn.dataset.id); return; }
+
+          const editBtn = e.target.closest('.btn-edit-vault-bucket');
+          if (editBtn) { openVaultBucketModal(editBtn.dataset.id); return; }
+
+          const delBtn = e.target.closest('.btn-del-vault-bucket');
+          if (delBtn) {
+            if (!state.vault || state.vault.buckets.length <= 1) return;
+            state.vault.buckets = state.vault.buckets.filter(b => b.id !== delBtn.dataset.id);
+            saveState();
+            renderAll();
+            showToast('Pos Berankas dihapus');
+          }
+        });
+
+        document.getElementById('overview-vault-list').addEventListener('click', e => {
+          const depBtn = e.target.closest('.btn-quick-vault-deposit');
+          if (depBtn) openVaultTxModal('deposit', depBtn.dataset.id);
         });
 
         // Quick Add Transaction Triggers
@@ -3199,7 +3893,7 @@
         });
 
         document.querySelectorAll('.close-modal').forEach(btn => btn.addEventListener('click', closeAllModals));
-        ['modal-new-cycle', 'modal-plan-item', 'modal-tx', 'modal-rollover', 'modal-data'].forEach(id => {
+        ['modal-new-cycle', 'modal-plan-item', 'modal-tx', 'modal-rollover', 'modal-vault-bucket', 'modal-vault-tx', 'modal-data'].forEach(id => {
           document.getElementById(id).addEventListener('click', e => {
             if (e.target.id === id) closeAllModals();
           });
